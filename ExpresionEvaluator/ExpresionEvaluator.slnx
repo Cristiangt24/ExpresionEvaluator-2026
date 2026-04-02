@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ExpresionEvaluator-UI.Win/ExpresionEvaluator-UI.Win.csproj" Id="1b634e79-7e80-41ec-a08d-98f49d2984eb" />
+  <Project Path="ExpresionEvaluator.Core/ExpresionEvaluator.Core.csproj" Id="cfedaae5-b3a3-42be-b5ff-4788a5eee416" />
+  <Project Path="ExpresionEvaluator.UI.Console/ExpresionEvaluator.UI.Console.csproj" Id="e3c44b75-1719-4fb8-bfbc-df54e7f33374" />
+</Solution>
